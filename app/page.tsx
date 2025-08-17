@@ -160,7 +160,7 @@ export default function Home() {
           <div className="grid md:grid-cols-2 gap-8">
             <div className="bg-gray-50 p-6 rounded-lg">
               <p className="text-gray-700 mb-4 italic">
-                "Since implementing Gotcha.ai, our expensive ad traffic finally gets the attention it deserves. The real-time engagement has tripled our conversion rates - it's like having our best salesperson talk to every single visitor."
+                &ldquo;Since implementing Gotcha.ai, our expensive ad traffic finally gets the attention it deserves. The real-time engagement has tripled our conversion rates - it&apos;s like having our best salesperson talk to every single visitor.&rdquo;
               </p>
               <div className="text-sm">
                 <div className="font-semibold text-gray-900">Head of E-commerce</div>
@@ -169,7 +169,7 @@ export default function Home() {
             </div>
             <div className="bg-gray-50 p-6 rounded-lg">
               <p className="text-gray-700 mb-4 italic">
-                "What impressed me most was how quickly Gotcha.ai picked up our product catalog and brand voice. It's not just another chatbot - it actually guides customers through complex product decisions just like our in-store experts would."
+                &ldquo;What impressed me most was how quickly Gotcha.ai picked up our product catalog and brand voice. It&apos;s not just another chatbot - it actually guides customers through complex product decisions just like our in-store experts would.&rdquo;
               </p>
               <div className="text-sm">
                 <div className="font-semibold text-gray-900">CTO</div>
