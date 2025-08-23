@@ -285,7 +285,35 @@ const Navbar: React.FC = () => {
            >
              <Menu className={cn("w-6 h-6 text-gray-700 transition-transform duration-300 ease-out", isMobileMenuOpen && "rotate-90")} />
            </button>
-           {isSignedIn && (
+           
+           {/* Desktop Action Buttons */}
+           {!isSignedIn ? (
+             <div className="hidden md:flex items-center space-x-4">
+               <SignInButton mode="modal">
+                 <button
+                   className="font-medium transition-all duration-200 px-4 py-2 rounded-lg hover:bg-gray-100 active:scale-95"
+                   style={{
+                     color: 'var(--gray700)',
+                     fontSize: '1rem',
+                     lineHeight: '1.5rem',
+                   }}
+                 >
+                   Log in
+                 </button>
+               </SignInButton>
+               <SignUpButton mode="modal">
+                 <button
+                   className="bg-blue-600 hover:bg-blue-500 text-white px-4 py-2 rounded-lg font-medium transition-all duration-200"
+                   style={{
+                     fontSize: '1rem',
+                     lineHeight: '1.5rem',
+                   }}
+                 >
+                   Sign up for free
+                 </button>
+               </SignUpButton>
+             </div>
+           ) : (
              <div className="hidden md:flex items-center space-x-3">
                <div className="text-right">
                  <div className="text-sm font-medium text-gray-900" style={{ fontSize: '1rem', lineHeight: '1.5rem' }}>
